@@ -1,0 +1,30 @@
+{
+ "skill": "90c5cee9.ad727726",
+ "harness": "1.1",
+ "name": "Package Downloads",
+ "prompt": "Create some fun widget useful for me: downloads of my Python package whisper-normalizer, daily, weekly, monthly and in total so far, with data collected from https://clickpy.clickhouse.com/dashboard/whisper-normalizer, with nerdy charts for a developer that a data nerd can read (real values and scales, no circles), and the change against the time before. Numbers in the Indian system: lakhs, crores etc",
+ "look": {
+  "level": 3,
+  "style": "Terminal log",
+  "idea": "How much my package is downloaded, and its change",
+  "hero": "latest downloads in white monospaced digits, over bars with a labeled axis",
+  "archetype": "chart",
+  "palette": "near-black, warm white numbers, bars in one spectrum from blue (quiet) to orange (peak)",
+  "type": "default, numbers monospaced, number 34"
+ },
+ "hosts": [
+  "pypistats.org",
+  "sql-clickhouse.clickhouse.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "asked",
+   "words": "daily",
+   "minutes": 360
+  }
+ ]
+}
