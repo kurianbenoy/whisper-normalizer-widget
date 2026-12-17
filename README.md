@@ -4,6 +4,9 @@ An iPhone Home Screen and Lock Screen widget that shows PyPI downloads of
 [whisper-normalizer](https://github.com/kurianbenoy/whisper_normalizer).
 It runs inside the Claude app and was built with Claude.
 
+Read the story behind it, with screenshots:
+[I built an Apple Widget - for tracking whisper-normalizer downloads](https://kurianbenoy.org/posts/2026/claude-widgets.html)
+
 ## What it shows
 
 - Downloads for the latest day, the last 7 days, the last 30 days and all time
